@@ -44,7 +44,7 @@ $ python3 skills/colophon/scripts/sigil.py --platform slack --model claude-opus-
 The output is one line in the link syntax of the chosen platform, ready to paste.
 One sigil per contribution, at the end of the text, after the final punctuation, separated by a space.
 
-In **git commits** the convention remains the `Assisted-by: Claude:claude-opus-5` trailer rather than the sigil — different readers, different places.
+In **git commits** the convention remains the `Co-authored-by: Claude Opus 5 <noreply@anthropic.com>` trailer rather than the sigil — different readers, different places.
 
 ## When to mark
 

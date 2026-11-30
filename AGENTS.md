@@ -84,7 +84,7 @@ Work as a pair programmer, not a silent code generator:
 
 ## Git & Pull Requests
 
-- Commits with substantial AI contribution carry the `Assisted-by: Claude:<model-id>` trailer — **not** the sigil, which is for prose in tickets and chat.
+- Commits with substantial AI contribution carry the `Co-authored-by: Claude <Model> <noreply@anthropic.com>` trailer — **not** the sigil, which is for prose in tickets and chat.
 - Never amend and force-push a PR branch — address review feedback with new commits; amending destroys review context.
 
 ---
